@@ -1,0 +1,16 @@
+# pubinfo-tools ignore rules
+
+# raw data files
+*.dat
+*.lob
+*.zip
+*.txt
+*.log
+*.csv
+
+# temp MySQL batch files
+lob_insert_batch.sql
+
+# macOS junk
+.DS_Store
+
